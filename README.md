@@ -66,4 +66,4 @@ I learned that a matching name doesn't mean a matching customer. Two companies c
 
 Python, SQL (SQLite), Excel
 
-I used Claude to write the code and make the data. I ran the duplicate, merge, do not contact and money checks myself in DB Browser and confirmed the results.
+I used Claude to generate the data and help vibecode. I ran the duplicate, merge, do not contact and money checks myself in DB Browser and confirmed the results.
