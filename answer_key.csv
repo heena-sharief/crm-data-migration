@@ -1,0 +1,574 @@
+file,row_id,problem,expected
+customers,C1054,same name as another company,kept separate
+customers,C1179,same name as another company,kept separate
+customers,C1185,same name as another company,kept separate
+customers,C1631,same name as another company,kept separate
+customers,C1684,same name as another company,kept separate
+customers,C1710,same name as another company,kept separate
+customers,C1724,same name as another company,kept separate
+customers,C1780,same name as another company,kept separate
+customers,C2015,same name as another company,kept separate
+customers,C2272,same name as another company,kept separate
+customers,C2340,same name as another company,kept separate
+customers,C2372,same name as another company,kept separate
+customers,C2496,same name as another company,kept separate
+customers,C2541,same name as another company,kept separate
+customers,C2586,same name as another company,kept separate
+customers,C1004,zip lost its leading zero,fixed
+customers,C1006,zip lost its leading zero,fixed
+customers,C1013,zip lost its leading zero,fixed
+customers,C1016,zip lost its leading zero,fixed
+customers,C1017,zip lost its leading zero,fixed
+customers,C1020,zip lost its leading zero,fixed
+customers,C1023,zip lost its leading zero,fixed
+customers,C1031,zip lost its leading zero,fixed
+customers,C1033,zip lost its leading zero,fixed
+customers,C1038,zip lost its leading zero,fixed
+customers,C1051,zip lost its leading zero,fixed
+customers,C1058,zip lost its leading zero,fixed
+customers,C1061,zip lost its leading zero,fixed
+customers,C1063,zip lost its leading zero,fixed
+customers,C1067,zip lost its leading zero,fixed
+customers,C1073,zip lost its leading zero,fixed
+customers,C1075,zip lost its leading zero,fixed
+customers,C1078,zip lost its leading zero,fixed
+customers,C1089,zip is missing a digit,held
+customers,C1092,zip lost its leading zero,fixed
+customers,C1096,zip is missing a digit,held
+customers,C1103,zip lost its leading zero,fixed
+customers,C1105,zip lost its leading zero,fixed
+customers,C1108,zip lost its leading zero,fixed
+customers,C1114,zip lost its leading zero,fixed
+customers,C1118,zip lost its leading zero,fixed
+customers,C1120,zip lost its leading zero,fixed
+customers,C1124,zip lost its leading zero,fixed
+customers,C1133,zip lost its leading zero,fixed
+customers,C1144,zip lost its leading zero,fixed
+customers,C1154,zip lost its leading zero,fixed
+customers,C1159,zip lost its leading zero,fixed
+customers,C1164,zip lost its leading zero,fixed
+customers,C1167,zip lost its leading zero,fixed
+customers,C1169,zip lost its leading zero,fixed
+customers,C1171,zip lost its leading zero,fixed
+customers,C1176,zip lost its leading zero,fixed
+customers,C1183,zip lost its leading zero,fixed
+customers,C1185,zip lost its leading zero,fixed
+customers,C1189,zip lost its leading zero,fixed
+customers,C1203,zip lost its leading zero,fixed
+customers,C1208,zip lost its leading zero,fixed
+customers,C1212,zip lost its leading zero,fixed
+customers,C1224,zip lost its leading zero,fixed
+customers,C1225,zip lost its leading zero,fixed
+customers,C1230,zip lost its leading zero,fixed
+customers,C1233,phone is missing digits,held
+customers,C1236,zip lost its leading zero,fixed
+customers,C1240,zip lost its leading zero,fixed
+customers,C1244,zip lost its leading zero,fixed
+customers,C1246,zip lost its leading zero,fixed
+customers,C1249,zip lost its leading zero,fixed
+customers,C1260,zip lost its leading zero,fixed
+customers,C1262,zip lost its leading zero,fixed
+customers,C1263,zip lost its leading zero,fixed
+customers,C1266,zip lost its leading zero,fixed
+customers,C1270,zip lost its leading zero,fixed
+customers,C1271,zip lost its leading zero,fixed
+customers,C1284,zip lost its leading zero,fixed
+customers,C1288,zip lost its leading zero,fixed
+customers,C1289,zip lost its leading zero,fixed
+customers,C1294,zip lost its leading zero,fixed
+customers,C1302,zip lost its leading zero,fixed
+customers,C1310,zip lost its leading zero,fixed
+customers,C1312,zip lost its leading zero,fixed
+customers,C1320,zip lost its leading zero,fixed
+customers,C1324,zip lost its leading zero,fixed
+customers,C1331,zip lost its leading zero,fixed
+customers,C1333,zip lost its leading zero,fixed
+customers,C1336,zip lost its leading zero,fixed
+customers,C1338,zip lost its leading zero,fixed
+customers,C1339,zip lost its leading zero,fixed
+customers,C1341,zip lost its leading zero,fixed
+customers,C1343,zip lost its leading zero,fixed
+customers,C1345,zip lost its leading zero,fixed
+customers,C1350,zip lost its leading zero,fixed
+customers,C1356,zip lost its leading zero,fixed
+customers,C1358,zip lost its leading zero,fixed
+customers,C1361,zip lost its leading zero,fixed
+customers,C1366,zip lost its leading zero,fixed
+customers,C1369,zip lost its leading zero,fixed
+customers,C1377,zip lost its leading zero,fixed
+customers,C1379,zip lost its leading zero,fixed
+customers,C1382,zip lost its leading zero,fixed
+customers,C1387,zip lost its leading zero,fixed
+customers,C1393,zip lost its leading zero,fixed
+customers,C1400,zip lost its leading zero,fixed
+customers,C1402,zip lost its leading zero,fixed
+customers,C1406,zip lost its leading zero,fixed
+customers,C1409,zip lost its leading zero,fixed
+customers,C1417,zip lost its leading zero,fixed
+customers,C1418,zip lost its leading zero,fixed
+customers,C1421,zip lost its leading zero,fixed
+customers,C1432,zip lost its leading zero,fixed
+customers,C1435,zip lost its leading zero,fixed
+customers,C1439,zip lost its leading zero,fixed
+customers,C1444,zip lost its leading zero,fixed
+customers,C1445,zip lost its leading zero,fixed
+customers,C1453,zip lost its leading zero,fixed
+customers,C1456,zip lost its leading zero,fixed
+customers,C1458,zip lost its leading zero,fixed
+customers,C1460,zip lost its leading zero,fixed
+customers,C1471,zip lost its leading zero,fixed
+customers,C1473,zip lost its leading zero,fixed
+customers,C1477,zip lost its leading zero,fixed
+customers,C1489,zip lost its leading zero,fixed
+customers,C1490,zip lost its leading zero,fixed
+customers,C1491,zip lost its leading zero,fixed
+customers,C1492,zip lost its leading zero,fixed
+customers,C1493,zip lost its leading zero,fixed
+customers,C1494,zip lost its leading zero,fixed
+customers,C1497,zip lost its leading zero,fixed
+customers,C1498,zip lost its leading zero,fixed
+customers,C1503,zip lost its leading zero,fixed
+customers,C1507,zip lost its leading zero,fixed
+customers,C1511,zip lost its leading zero,fixed
+customers,C1514,zip lost its leading zero,fixed
+customers,C1523,zip lost its leading zero,fixed
+customers,C1526,zip lost its leading zero,fixed
+customers,C1527,zip lost its leading zero,fixed
+customers,C1528,zip lost its leading zero,fixed
+customers,C1529,zip lost its leading zero,fixed
+customers,C1551,zip lost its leading zero,fixed
+customers,C1555,zip lost its leading zero,fixed
+customers,C1563,zip lost its leading zero,fixed
+customers,C1567,zip lost its leading zero,fixed
+customers,C1570,zip lost its leading zero,fixed
+customers,C1571,zip lost its leading zero,fixed
+customers,C1579,zip lost its leading zero,fixed
+customers,C1580,zip lost its leading zero,fixed
+customers,C1581,zip lost its leading zero,fixed
+customers,C1586,zip lost its leading zero,fixed
+customers,C1589,zip lost its leading zero,fixed
+customers,C1591,zip lost its leading zero,fixed
+customers,C1597,zip lost its leading zero,fixed
+customers,C1598,zip lost its leading zero,fixed
+customers,C1601,zip lost its leading zero,fixed
+customers,C1602,zip lost its leading zero,fixed
+customers,C1608,zip lost its leading zero,fixed
+customers,C1611,zip lost its leading zero,fixed
+customers,C1614,zip lost its leading zero,fixed
+customers,C1623,zip lost its leading zero,fixed
+customers,C1625,zip lost its leading zero,fixed
+customers,C1625,phone is missing digits,held
+customers,C1627,zip lost its leading zero,fixed
+customers,C1641,zip lost its leading zero,fixed
+customers,C1646,zip lost its leading zero,fixed
+customers,C1649,zip lost its leading zero,fixed
+customers,C1650,zip lost its leading zero,fixed
+customers,C1651,zip lost its leading zero,fixed
+customers,C1653,phone is missing digits,held
+customers,C1654,zip lost its leading zero,fixed
+customers,C1657,zip lost its leading zero,fixed
+customers,C1659,zip lost its leading zero,fixed
+customers,C1662,zip lost its leading zero,fixed
+customers,C1663,zip lost its leading zero,fixed
+customers,C1674,zip lost its leading zero,fixed
+customers,C1679,zip lost its leading zero,fixed
+customers,C1687,zip lost its leading zero,fixed
+customers,C1699,zip lost its leading zero,fixed
+customers,C1708,zip lost its leading zero,fixed
+customers,C1718,zip lost its leading zero,fixed
+customers,C1727,zip lost its leading zero,fixed
+customers,C1729,zip lost its leading zero,fixed
+customers,C1733,zip lost its leading zero,fixed
+customers,C1739,zip lost its leading zero,fixed
+customers,C1745,zip lost its leading zero,fixed
+customers,C1746,zip lost its leading zero,fixed
+customers,C1760,zip lost its leading zero,fixed
+customers,C1780,zip lost its leading zero,fixed
+customers,C1782,zip lost its leading zero,fixed
+customers,C1785,zip lost its leading zero,fixed
+customers,C1791,zip lost its leading zero,fixed
+customers,C1794,zip lost its leading zero,fixed
+customers,C1796,zip lost its leading zero,fixed
+customers,C1802,zip lost its leading zero,fixed
+customers,C1805,zip lost its leading zero,fixed
+customers,C1814,zip lost its leading zero,fixed
+customers,C1816,zip lost its leading zero,fixed
+customers,C1818,zip lost its leading zero,fixed
+customers,C1824,zip lost its leading zero,fixed
+customers,C1830,zip lost its leading zero,fixed
+customers,C1832,zip lost its leading zero,fixed
+customers,C1835,zip lost its leading zero,fixed
+customers,C1840,zip lost its leading zero,fixed
+customers,C1849,zip is missing a digit,held
+customers,C1855,zip lost its leading zero,fixed
+customers,C1858,zip lost its leading zero,fixed
+customers,C1860,zip is missing a digit,held
+customers,C1862,zip lost its leading zero,fixed
+customers,C1864,zip lost its leading zero,fixed
+customers,C1871,zip lost its leading zero,fixed
+customers,C1873,zip lost its leading zero,fixed
+customers,C1876,zip lost its leading zero,fixed
+customers,C1878,zip lost its leading zero,fixed
+customers,C1881,zip lost its leading zero,fixed
+customers,C1883,zip lost its leading zero,fixed
+customers,C1892,zip lost its leading zero,fixed
+customers,C1897,zip lost its leading zero,fixed
+customers,C1899,zip lost its leading zero,fixed
+customers,C1900,zip lost its leading zero,fixed
+customers,C1905,zip lost its leading zero,fixed
+customers,C1907,zip lost its leading zero,fixed
+customers,C1909,zip lost its leading zero,fixed
+customers,C1911,zip lost its leading zero,fixed
+customers,C1914,zip lost its leading zero,fixed
+customers,C1919,zip lost its leading zero,fixed
+customers,C1919,phone is missing digits,held
+customers,C1920,zip lost its leading zero,fixed
+customers,C1924,zip lost its leading zero,fixed
+customers,C1926,zip lost its leading zero,fixed
+customers,C1928,zip lost its leading zero,fixed
+customers,C1934,zip lost its leading zero,fixed
+customers,C1935,zip lost its leading zero,fixed
+customers,C1937,zip lost its leading zero,fixed
+customers,C1938,zip lost its leading zero,fixed
+customers,C1942,zip lost its leading zero,fixed
+customers,C1948,zip lost its leading zero,fixed
+customers,C1957,zip lost its leading zero,fixed
+customers,C1961,zip lost its leading zero,fixed
+customers,C1964,zip lost its leading zero,fixed
+customers,C1967,zip lost its leading zero,fixed
+customers,C1969,zip lost its leading zero,fixed
+customers,C1975,zip lost its leading zero,fixed
+customers,C1977,zip lost its leading zero,fixed
+customers,C1983,zip lost its leading zero,fixed
+customers,C1987,zip lost its leading zero,fixed
+customers,C1990,zip is missing a digit,held
+customers,C1992,zip lost its leading zero,fixed
+customers,C2002,zip lost its leading zero,fixed
+customers,C2011,zip lost its leading zero,fixed
+customers,C2015,zip lost its leading zero,fixed
+customers,C2018,zip lost its leading zero,fixed
+customers,C2024,zip lost its leading zero,fixed
+customers,C2026,zip lost its leading zero,fixed
+customers,C2028,zip lost its leading zero,fixed
+customers,C2041,zip lost its leading zero,fixed
+customers,C2047,zip lost its leading zero,fixed
+customers,C2049,zip lost its leading zero,fixed
+customers,C2056,zip lost its leading zero,fixed
+customers,C2058,zip lost its leading zero,fixed
+customers,C2062,zip lost its leading zero,fixed
+customers,C2065,zip lost its leading zero,fixed
+customers,C2075,zip lost its leading zero,fixed
+customers,C2082,zip lost its leading zero,fixed
+customers,C2090,zip lost its leading zero,fixed
+customers,C2096,zip lost its leading zero,fixed
+customers,C2112,zip lost its leading zero,fixed
+customers,C2116,zip lost its leading zero,fixed
+customers,C2126,zip lost its leading zero,fixed
+customers,C2127,zip lost its leading zero,fixed
+customers,C2134,zip lost its leading zero,fixed
+customers,C2143,zip lost its leading zero,fixed
+customers,C2144,zip lost its leading zero,fixed
+customers,C2150,zip lost its leading zero,fixed
+customers,C2153,zip lost its leading zero,fixed
+customers,C2159,zip lost its leading zero,fixed
+customers,C2163,zip lost its leading zero,fixed
+customers,C2165,zip lost its leading zero,fixed
+customers,C2168,zip lost its leading zero,fixed
+customers,C2172,zip lost its leading zero,fixed
+customers,C2182,zip lost its leading zero,fixed
+customers,C2184,zip lost its leading zero,fixed
+customers,C2191,zip lost its leading zero,fixed
+customers,C2193,zip lost its leading zero,fixed
+customers,C2201,zip lost its leading zero,fixed
+customers,C2207,zip lost its leading zero,fixed
+customers,C2218,zip lost its leading zero,fixed
+customers,C2219,zip is missing a digit,held
+customers,C2228,zip lost its leading zero,fixed
+customers,C2232,zip lost its leading zero,fixed
+customers,C2235,zip lost its leading zero,fixed
+customers,C2236,zip lost its leading zero,fixed
+customers,C2239,zip lost its leading zero,fixed
+customers,C2240,zip lost its leading zero,fixed
+customers,C2241,zip lost its leading zero,fixed
+customers,C2246,zip lost its leading zero,fixed
+customers,C2253,zip lost its leading zero,fixed
+customers,C2257,zip lost its leading zero,fixed
+customers,C2266,zip lost its leading zero,fixed
+customers,C2269,zip lost its leading zero,fixed
+customers,C2272,zip lost its leading zero,fixed
+customers,C2283,zip lost its leading zero,fixed
+customers,C2295,zip lost its leading zero,fixed
+customers,C2298,zip lost its leading zero,fixed
+customers,C2304,zip lost its leading zero,fixed
+customers,C2309,zip lost its leading zero,fixed
+customers,C2312,zip lost its leading zero,fixed
+customers,C2315,zip lost its leading zero,fixed
+customers,C2319,zip lost its leading zero,fixed
+customers,C2326,zip lost its leading zero,fixed
+customers,C2330,zip lost its leading zero,fixed
+customers,C2337,zip lost its leading zero,fixed
+customers,C2343,zip lost its leading zero,fixed
+customers,C2347,zip lost its leading zero,fixed
+customers,C2351,zip lost its leading zero,fixed
+customers,C2355,zip lost its leading zero,fixed
+customers,C2357,zip lost its leading zero,fixed
+customers,C2364,zip lost its leading zero,fixed
+customers,C2367,zip lost its leading zero,fixed
+customers,C2376,zip lost its leading zero,fixed
+customers,C2378,zip lost its leading zero,fixed
+customers,C2382,zip lost its leading zero,fixed
+customers,C2384,zip lost its leading zero,fixed
+customers,C2386,zip lost its leading zero,fixed
+customers,C2388,zip lost its leading zero,fixed
+customers,C2391,zip lost its leading zero,fixed
+customers,C2396,zip lost its leading zero,fixed
+customers,C2397,zip lost its leading zero,fixed
+customers,C2398,zip lost its leading zero,fixed
+customers,C2400,zip lost its leading zero,fixed
+customers,C2402,zip lost its leading zero,fixed
+customers,C2403,zip lost its leading zero,fixed
+customers,C2421,zip lost its leading zero,fixed
+customers,C2431,zip lost its leading zero,fixed
+customers,C2441,zip lost its leading zero,fixed
+customers,C2444,zip lost its leading zero,fixed
+customers,C2446,zip lost its leading zero,fixed
+customers,C2449,zip lost its leading zero,fixed
+customers,C2454,zip lost its leading zero,fixed
+customers,C2464,zip lost its leading zero,fixed
+customers,C2465,zip lost its leading zero,fixed
+customers,C2470,zip lost its leading zero,fixed
+customers,C2474,zip lost its leading zero,fixed
+customers,C2478,zip lost its leading zero,fixed
+customers,C2491,zip lost its leading zero,fixed
+customers,C2493,zip lost its leading zero,fixed
+customers,C2497,zip lost its leading zero,fixed
+customers,C2498,zip lost its leading zero,fixed
+customers,C2504,zip lost its leading zero,fixed
+customers,C2505,zip lost its leading zero,fixed
+customers,C2506,zip lost its leading zero,fixed
+customers,C2511,zip lost its leading zero,fixed
+customers,C2514,zip is missing a digit,held
+customers,C2520,zip lost its leading zero,fixed
+customers,C2530,zip lost its leading zero,fixed
+customers,C2544,zip lost its leading zero,fixed
+customers,C2546,zip lost its leading zero,fixed
+customers,C2547,zip lost its leading zero,fixed
+customers,C2548,zip lost its leading zero,fixed
+customers,C2550,zip lost its leading zero,fixed
+customers,C2552,zip lost its leading zero,fixed
+customers,C2556,zip lost its leading zero,fixed
+customers,C2572,zip lost its leading zero,fixed
+customers,C2574,zip lost its leading zero,fixed
+customers,C2579,zip lost its leading zero,fixed
+customers,C2582,zip lost its leading zero,fixed
+customers,C2595,zip lost its leading zero,fixed
+customers,C2595,phone is missing digits,held
+customers,C2599,zip lost its leading zero,fixed
+customers,C2600,zip lost its leading zero,fixed
+customers,C2602,duplicate customer,merged into C2028
+customers,C2605,duplicate customer,merged into C2044
+customers,C2608,duplicate customer,merged into C2476
+customers,C2611,duplicate customer,merged into C1903
+customers,C1197,do not contact flag is on only one copy,flag kept
+customers,C2613,duplicate customer,merged into C1197
+customers,C2616,duplicate customer,merged into C1016
+customers,C2619,duplicate customer,merged into C1267
+customers,C2622,duplicate customer,merged into C1657
+customers,C2624,duplicate customer,merged into C2336
+customers,C2626,duplicate customer,merged into C1141
+customers,C2628,duplicate customer,merged into C1353
+customers,C2629,duplicate customer,merged into C2269
+customers,C2631,duplicate customer,merged into C2295
+customers,C2632,duplicate customer,merged into C1553
+customers,C2634,duplicate customer,merged into C2230
+customers,C2636,duplicate customer,merged into C1957
+customers,C2638,duplicate customer,merged into C1118
+customers,C2641,duplicate customer,merged into C2124
+customers,C2644,duplicate customer,merged into C2323
+customers,C2645,duplicate customer,merged into C1356
+customers,C2648,duplicate customer,merged into C1046
+customers,C1224,do not contact flag is on only one copy,flag kept
+customers,C2651,duplicate customer,merged into C1224
+customers,C1905,do not contact flag is on only one copy,flag kept
+customers,C2653,duplicate customer,merged into C1905
+customers,C2654,duplicate customer,merged into C2461
+customers,C2655,duplicate customer,merged into C1780
+customers,C2656,duplicate customer,merged into C1300
+customers,C2659,duplicate customer,merged into C2212
+customers,C2661,duplicate customer,merged into C2099
+customers,C2664,duplicate customer,merged into C1385
+customers,C2665,duplicate customer,merged into C2367
+customers,C2666,duplicate customer,merged into C1715
+customers,C2667,duplicate customer,merged into C1087
+customers,C2669,duplicate customer,merged into C1324
+customers,C2670,duplicate customer,merged into C1937
+customers,C2673,duplicate customer,merged into C1702
+customers,C2674,duplicate customer,merged into C1938
+customers,C2677,duplicate customer,merged into C1227
+customers,C2678,duplicate customer,merged into C1486
+customers,C2187,do not contact flag is on only one copy,flag kept
+customers,C2681,duplicate customer,merged into C2187
+customers,C1926,do not contact flag is on only one copy,flag kept
+customers,C2683,duplicate customer,merged into C1926
+customers,C2685,duplicate customer,merged into C1526
+customers,C2508,do not contact flag is on only one copy,flag kept
+customers,C2687,duplicate customer,merged into C2508
+customers,C1288,do not contact flag is on only one copy,flag kept
+customers,C2689,duplicate customer,merged into C1288
+customers,C2692,duplicate customer,merged into C1158
+customers,C2694,duplicate customer,merged into C1271
+customers,C2172,do not contact flag is on only one copy,flag kept
+customers,C2696,duplicate customer,merged into C2172
+customers,C2698,duplicate customer,merged into C1554
+customers,C2700,duplicate customer,merged into C1358
+customers,C2702,duplicate customer,merged into C1917
+customers,C2703,duplicate customer,merged into C1480
+customers,C2704,duplicate customer,merged into C1816
+customers,C2343,do not contact flag is on only one copy,flag kept
+customers,C2705,duplicate customer,merged into C2343
+customers,C2707,duplicate customer,merged into C1444
+customers,C2709,duplicate customer,merged into C1456
+customers,C2161,do not contact flag is on only one copy,flag kept
+customers,C2710,duplicate customer,merged into C2161
+customers,C2184,do not contact flag is on only one copy,flag kept
+customers,C2711,duplicate customer,merged into C2184
+customers,C2713,duplicate customer,merged into C1630
+customers,C2715,duplicate customer,merged into C1001
+customers,C2718,duplicate customer,merged into C2036
+customers,C2719,duplicate customer,merged into C1799
+customers,C2720,duplicate customer,merged into C1754
+customers,C2721,duplicate customer,merged into C1513
+customers,C2724,duplicate customer,merged into C1263
+customers,C2727,duplicate customer,merged into C1471
+customers,C2729,duplicate customer,merged into C1958
+customers,C2732,duplicate customer,merged into C2445
+customers,C2735,duplicate customer,merged into C1732
+customers,C2738,duplicate customer,merged into C1345
+customers,C2741,duplicate customer,merged into C2465
+customers,C2742,duplicate customer,merged into C1920
+customers,C2743,duplicate customer,merged into C1256
+customers,C2744,"same name and city, different phone",loaded and flagged
+customers,C2747,"same name and city, different phone",loaded and flagged
+customers,C2748,"same name and city, different phone",loaded and flagged
+customers,C2750,"same name and city, different phone",loaded and flagged
+customers,C2752,"same name and city, different phone",loaded and flagged
+customers,C2753,"same name and city, different phone",loaded and flagged
+customers,C2754,"same name and city, different phone",loaded and flagged
+customers,C2755,"same name and city, different phone",loaded and flagged
+customers,C2757,"same name and city, different phone",loaded and flagged
+customers,C2758,test record,excluded
+customers,C2759,test record,excluded
+customers,C2760,test record,excluded
+customers,C2761,test record,excluded
+contacts,P5031,email is not valid,held
+contacts,P5045,email is not valid,held
+contacts,P5058,email is not valid,held
+contacts,P5082,belongs to a customer on hold,held
+contacts,P5086,belongs to a customer on hold,held
+contacts,P5095,customer does not exist,held
+contacts,P5183,email is not valid,held
+contacts,P5184,email is not valid,held
+contacts,P5193,belongs to a customer on hold,held
+contacts,P5254,email is not valid,held
+contacts,P5263,email is not valid,held
+contacts,P5341,email is not valid,held
+contacts,P5382,email is not valid,held
+contacts,P5385,email is not valid,held
+contacts,P5438,email is not valid,held
+contacts,P5471,email is not valid,held
+contacts,P5510,email is not valid,held
+contacts,P5536,email is not valid,held
+contacts,P5537,belongs to a customer on hold,held
+contacts,P5550,customer does not exist,held
+contacts,P5553,email is not valid,held
+contacts,P5563,belongs to a customer on hold,held
+contacts,P5581,customer does not exist,held
+contacts,P5647,email is not valid,held
+contacts,P5650,customer does not exist,held
+contacts,P5661,email is not valid,held
+contacts,P5663,email is not valid,held
+contacts,P5665,customer does not exist,held
+contacts,P5670,email is not valid,held
+contacts,P5671,customer does not exist,held
+contacts,P5689,email is not valid,held
+contacts,P5695,customer does not exist,held
+contacts,P5697,email is not valid,held
+contacts,P5702,customer does not exist,held
+contacts,P5717,belongs to a customer on hold,held
+contacts,P5729,belongs to a customer on hold,held
+contacts,P5730,belongs to a customer on hold,held
+contacts,P5780,belongs to a customer on hold,held
+contacts,P5843,belongs to a customer on hold,held
+contacts,P5844,belongs to a customer on hold,held
+contacts,P5894,customer does not exist,held
+contacts,P5915,customer does not exist,held
+contacts,P5929,customer does not exist,held
+contacts,P5946,email is not valid,held
+contacts,P5947,email is not valid,held
+contacts,P5957,email is not valid,held
+contacts,P6011,email is not valid,held
+contacts,P6031,belongs to a customer on hold,held
+contacts,P6040,customer does not exist,held
+contacts,P6058,email is not valid,held
+contacts,P6089,email is not valid,held
+contacts,P6092,customer does not exist,held
+contacts,P6167,customer does not exist,held
+contacts,P6181,customer does not exist,held
+contacts,P6247,email is not valid,held
+contacts,P6270,belongs to a customer on hold,held
+contacts,P6271,belongs to a customer on hold,held
+contacts,P6299,customer does not exist,held
+contacts,P6304,customer does not exist,held
+contacts,P6315,email is not valid,held
+contacts,P6317,customer does not exist,held
+contacts,P6329,belongs to a customer on hold,held
+contacts,P6330,belongs to a customer on hold,held
+quotes,Q20055,status has no match,held
+quotes,Q20074,belongs to a customer on hold,held
+quotes,Q20081,belongs to a customer on hold,held
+quotes,Q20110,status has no match,held
+quotes,Q20142,status has no match,held
+quotes,Q20178,belongs to a customer on hold,held
+quotes,Q20346,status has no match,held
+quotes,Q20348,amount is not a number,held
+quotes,Q20359,status has no match,held
+quotes,Q20383,amount is not a number,held
+quotes,Q20492,belongs to a customer on hold,held
+quotes,Q20493,belongs to a customer on hold,held
+quotes,Q20494,belongs to a customer on hold,held
+quotes,Q20519,belongs to a customer on hold,held
+quotes,Q20520,belongs to a customer on hold,held
+quotes,Q20521,belongs to a customer on hold,held
+quotes,Q20541,amount is not a number,held
+quotes,Q20558,status has no match,held
+quotes,Q20602,status has no match,held
+quotes,Q20616,status has no match,held
+quotes,Q20651,belongs to a customer on hold,held
+quotes,Q20656,status has no match,held
+quotes,Q20661,belongs to a customer on hold,held
+quotes,Q20662,belongs to a customer on hold,held
+quotes,Q20683,status has no match,held
+quotes,Q20695,belongs to a customer on hold,held
+quotes,Q20696,belongs to a customer on hold,held
+quotes,Q20749,status has no match,held
+quotes,Q20752,belongs to a customer on hold,held
+quotes,Q20824,amount is not a number,held
+quotes,Q20834,amount is not a number,held
+quotes,Q20876,status has no match,held
+quotes,Q20940,status has no match,held
+quotes,Q20957,amount is not a number,held
+quotes,Q21028,status has no match,held
+quotes,Q21102,amount is not a number,held
+quotes,Q21124,amount is not a number,held
+quotes,Q21125,status has no match,held
+quotes,Q21141,belongs to a customer on hold,held
+quotes,Q21142,belongs to a customer on hold,held
+quotes,Q21155,amount is not a number,held
+quotes,Q21160,status has no match,held
+quotes,Q21207,status has no match,held
+quotes,Q21210,belongs to a customer on hold,held
+quotes,Q21211,belongs to a customer on hold,held
+quotes,Q21217,belongs to a test record,excluded
+quotes,Q21218,belongs to a test record,excluded
+quotes,Q21219,belongs to a test record,excluded
+quotes,Q21220,belongs to a test record,excluded

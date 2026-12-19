@@ -1,0 +1,798 @@
+Company ID,Company name,Phone number,City,State/Region,Postal code,Do not contact
+C1001,Vista Business Center Co,4145556608,Milwaukee,WI,53292,No
+C1002,Clearwater Nursery Inc,3125552104,Chicago,IL,60650,No
+C1004,Vista Church Inc,8605558996,Hartford,CT,06179,No
+C1006,Forest Glen Brewery Co,8605557408,Hartford,CT,06145,No
+C1007,Kingsley Shopping Center Inc,6085552782,Madison,WI,53739,No
+C1009,Old Mill Medical Plaza,3125558141,Chicago,IL,60682,No
+C1012,Sycamore Nursery LLC,6085558418,Madison,WI,53777,No
+C1013,Old Mill Hotel Co,5085558290,Worcester,MA,01686,No
+C1016,Crestview Golf Club Inc,5085556902,Worcester,MA,01602,No
+C1017,Kingsley Condominiums,6175550477,Boston,MA,02146,No
+C1019,Brookside Senior Living,3125552577,Chicago,IL,60661,No
+C1020,Tower Hotel LLC,6175551915,Boston,MA,02113,No
+C1023,Fairway Nursery Co,9735558452,Newark,NJ,07182,No
+C1025,Gateway Montessori School Inc,6305555088,Naperville,IL,60542,No
+C1027,Sunset Office Park Inc,6305556780,Naperville,IL,60559,No
+C1030,Brookside Nursery,4145559739,Milwaukee,WI,53244,No
+C1031,Ridgeway Shopping Center Inc,6175557639,Boston,MA,02157,No
+C1033,Carriage Nursery Inc,8605550337,Hartford,CT,06112,No
+C1035,Vista Medical Plaza,6305557353,Naperville,IL,60508,No
+C1037,Liberty Brewery Inc,8475551125,Evanston,IL,60255,No
+C1038,Union Square Office Park,8605555735,Hartford,CT,06114,No
+C1040,Brookside Office Park Co,3125551676,Chicago,IL,60656,No
+C1043,Highland Medical Plaza LLC,6305554328,Naperville,IL,60574,No
+C1046,Riverside Warehouse Inc,6085556865,Madison,WI,53768,No
+C1048,Copper Hill Townhomes,6085554269,Madison,WI,53795,No
+C1051,Woodland Nursery Co,9735555100,Newark,NJ,07134,No
+C1054,Sycamore Nursery Co,4145555213,Milwaukee,WI,53290,No
+C1056,Eastgate Warehouse,6305557565,Naperville,IL,60579,No
+C1058,Hillcrest Medical Plaza,6175555315,Boston,MA,02175,No
+C1060,Eastgate Storage Co,8475557861,Evanston,IL,60233,Yes
+C1061,Mulberry Golf Club Co,9735558924,Newark,NJ,07170,No
+C1063,Walnut Montessori School Co,6175554216,Boston,MA,02191,Yes
+C1064,Pine Hill Golf Club LLC,8475556014,Evanston,IL,60291,No
+C1067,Chestnut Condominiums LLC,8605552079,Hartford,CT,06138,No
+C1068,Norwood Office Park LLC,4145559654,Milwaukee,WI,53210,No
+C1071,Lakeview Medical Plaza LLC,8475554703,Evanston,IL,60297,No
+C1073,Union Square Condominiums Inc,8605556793,Hartford,CT,06107,No
+C1075,Brookside Golf Club LLC,8605557428,Hartford,CT,06109,No
+C1078,Carriage Montessori School Inc,9735554709,Newark,NJ,07101,No
+C1080,Sherwood Office Park,3125552469,Chicago,IL,60668,No
+C1081,Crestview Warehouse Inc,6085556326,Madison,WI,53760,No
+C1082,Prairie Point Golf Club Co,6305551519,Naperville,IL,60574,No
+C1083,Cedar Ridge Condominiums Co,4145559212,Milwaukee,WI,53269,No
+C1085,Northgate Business Center Co,6305552798,Naperville,IL,60518,No
+C1087,Summit Hotel Co,6085557715,Madison,WI,53776,No
+C1092,Hawthorn Brewery Co,8605554522,Hartford,CT,06129,No
+C1094,Stonebridge Golf Club,6085551693,Madison,WI,53792,No
+C1098,Highland Hotel,8475553301,Evanston,IL,60212,No
+C1100,Birchwood Senior Living Inc,8475555216,Evanston,IL,60204,No
+C1103,Granite Montessori School Co,8605553586,Hartford,CT,06170,Yes
+C1105,Hillcrest Storage,9735555607,Newark,NJ,07108,No
+C1108,Woodland Montessori School Co,8605558803,Hartford,CT,06152,No
+C1111,Crestview Business Center LLC,8475559804,Evanston,IL,60283,Yes
+C1114,Windsor Office Park Co,9735554328,Newark,NJ,07116,No
+C1116,Prairie Point Shopping Center Inc,4145550146,Milwaukee,WI,53259,No
+C1118,Glenwood Shopping Center Inc,9735559865,Newark,NJ,07126,No
+C1120,Waterford Apartments,5085551465,Worcester,MA,01626,No
+C1123,Harbor Storage,4145555199,Milwaukee,WI,53234,No
+C1124,Orchard Shopping Center Co,6175551297,Boston,MA,02124,No
+C1127,Oak Park Townhomes,4145557449,Milwaukee,WI,53260,Yes
+C1130,Union Square Nursery LLC,6085557608,Madison,WI,53736,No
+C1133,Canal Brewery,5085555151,Worcester,MA,01696,No
+C1134,Willow Creek Senior Living Inc,6085555335,Madison,WI,53732,No
+C1137,Dogwood Warehouse Co,4145554641,Milwaukee,WI,53202,No
+C1139,Rosewood Townhomes,6085551218,Madison,WI,53767,No
+C1141,Birchwood Condominiums LLC,6085556403,Madison,WI,53723,No
+C1144,Sycamore Condominiums LLC,6175559160,Boston,MA,02195,Yes
+C1145,Meadowbrook Condominiums Co,8475552147,Evanston,IL,60282,Yes
+C1148,Oak Park Apartments LLC,8475550833,Evanston,IL,60257,No
+C1149,Fox Hollow Senior Living LLC,3125557421,Chicago,IL,60648,Yes
+C1152,Regency Condominiums,6085558668,Madison,WI,53758,No
+C1154,Highland Condominiums LLC,5085555007,Worcester,MA,01614,No
+C1155,Heritage Montessori School LLC,6305558383,Naperville,IL,60532,No
+C1156,Northgate Shopping Center Inc,8475550114,Evanston,IL,60201,No
+C1157,Silver Lake Nursery,4145551615,Milwaukee,WI,53264,No
+C1158,Colonial Storage LLC,3125552265,Chicago,IL,60611,No
+C1159,Carriage Golf Club,8605550333,Hartford,CT,06161,No
+C1162,Windsor Condominiums Inc,3125559742,Chicago,IL,60627,No
+C1163,Pine Hill Warehouse Inc,4145551650,Milwaukee,WI,53263,No
+C1164,Tanglewood Senior Living Inc,6175559738,Boston,MA,02175,No
+C1167,Magnolia Shopping Center,9735555583,Newark,NJ,07161,No
+C1169,Gateway Business Center Inc,6175551579,Boston,MA,02143,No
+C1171,Hillcrest Brewery,8605554174,Hartford,CT,06126,No
+C1173,Silver Lake Hotel Inc,3125554351,Chicago,IL,60649,No
+C1176,Orchard Montessori School Inc,5085550407,Worcester,MA,01674,No
+C1179,Carriage Nursery Co,3125552535,Chicago,IL,60620,Yes
+C1182,Windsor Brewery Inc,3125550413,Chicago,IL,60660,No
+C1183,Sherwood Brewery LLC,6175558534,Boston,MA,02170,No
+C1185,Brookside Nursery LLC,9735558781,Newark,NJ,07160,Yes
+C1188,Tanglewood Apartments Inc,4145552916,Milwaukee,WI,53244,No
+C1189,Windsor Nursery,5085552297,Worcester,MA,01668,No
+C1190,Silver Lake Montessori School LLC,8475559636,Evanston,IL,60289,No
+C1193,Stonebridge Brewery Co,3125550997,Chicago,IL,60652,No
+C1196,Copper Hill Shopping Center,3125559502,Chicago,IL,60698,No
+C1197,Quarry Senior Living,4145556478,Milwaukee,WI,53238,Yes
+C1200,Magnolia Brewery Co,8475550856,Evanston,IL,60216,No
+C1203,Oak Park Golf Club,5085557774,Worcester,MA,01610,No
+C1205,Hawthorn Golf Club Inc,6305555995,Naperville,IL,60531,No
+C1208,Copper Hill Golf Club,8605550261,Hartford,CT,06170,No
+C1210,Silver Lake Shopping Center LLC,6085553185,Madison,WI,53706,No
+C1211,Tower Shopping Center Inc,3125555807,Chicago,IL,60614,No
+C1212,Colonial Montessori School LLC,6175558712,Boston,MA,02135,No
+C1215,Pebble Business Center Inc,6085551900,Madison,WI,53737,No
+C1218,Granite Senior Living,3125551078,Chicago,IL,60695,No
+C1221,Walnut Townhomes Inc,3125552866,Chicago,IL,60624,No
+C1224,Ivy Senior Living,5085556482,Worcester,MA,01663,Yes
+C1225,Fairway Business Center Co,6175558513,Boston,MA,02150,No
+C1227,Briar Brewery,3125551154,Chicago,IL,60635,No
+C1230,Lakeview Montessori School,9735556571,Newark,NJ,07152,Yes
+C1231,Walnut Hotel,6305550842,Naperville,IL,60593,No
+C1236,Clearwater Hotel Inc,6175553331,Boston,MA,02130,No
+C1238,Sherwood Church,3125550166,Chicago,IL,60614,No
+C1240,Chestnut Nursery,5085554999,Worcester,MA,01677,No
+C1241,Sterling Office Park Co,4145558837,Milwaukee,WI,53254,No
+C1244,Heritage Senior Living LLC,5085555554,Worcester,MA,01662,No
+C1246,Maple Grove Brewery Co,5085550952,Worcester,MA,01670,No
+C1247,Meadowbrook Office Park,3125552960,Chicago,IL,60622,Yes
+C1249,Crestview Church Co,8605558155,Hartford,CT,06132,No
+C1252,Maple Grove Office Park,8475550366,Evanston,IL,60253,Yes
+C1253,Spruce Golf Club,3125551433,Chicago,IL,60603,No
+C1256,Regency Townhomes Co,3125553052,Chicago,IL,60640,No
+C1258,Union Square Shopping Center Inc,3125554365,Chicago,IL,60636,No
+C1260,Vista Shopping Center Co,9735552713,Newark,NJ,07127,No
+C1262,Liberty Apartments,5085552593,Worcester,MA,01677,No
+C1263,Prairie Point Business Center Co,6175557242,Boston,MA,02139,No
+C1266,Sunset Apartments Co,5085551033,Worcester,MA,01623,No
+C1267,Greenfield Montessori School Inc,8475552084,Evanston,IL,60210,No
+C1270,Hawthorn Warehouse Inc,8605557626,Hartford,CT,06122,No
+C1271,Tanglewood Office Park Inc,8605554474,Hartford,CT,06173,No
+C1272,Waterford Hotel Inc,6305556127,Naperville,IL,60582,No
+C1273,Maple Grove Golf Club Co,8475555262,Evanston,IL,60250,No
+C1275,Elm Street Shopping Center,4145554861,Milwaukee,WI,53228,No
+C1278,Vista Apartments Co,8475550062,Evanston,IL,60241,No
+C1281,Highland Senior Living Co,6305550535,Naperville,IL,60553,No
+C1284,Stonebridge Townhomes Co,5085550753,Worcester,MA,01643,Yes
+C1286,Clearwater Townhomes LLC,6085558901,Madison,WI,53737,No
+C1287,Parkside Church LLC,6305557020,Naperville,IL,60548,Yes
+C1288,Ivy Apartments,8605551174,Hartford,CT,06166,Yes
+C1289,Canal Senior Living LLC,5085551879,Worcester,MA,01608,No
+C1291,Sterling Warehouse,6085556005,Madison,WI,53709,No
+C1294,Bayview Office Park Inc,9735552194,Newark,NJ,07180,No
+C1297,Sunset Montessori School LLC,3125559999,Chicago,IL,60681,No
+C1300,Westfield Condominiums LLC,6305559597,Naperville,IL,60537,No
+C1301,Windsor Business Center Inc,6305553772,Naperville,IL,60563,No
+C1302,Brookside Townhomes,9735555348,Newark,NJ,07168,No
+C1304,Sycamore Office Park Co,3125558328,Chicago,IL,60693,Yes
+C1307,Ivy Hotel LLC,6085556201,Madison,WI,53794,No
+C1310,Crestview Brewery Inc,6175555373,Boston,MA,02197,No
+C1312,Birchwood Nursery LLC,6175556906,Boston,MA,02167,No
+C1314,Northgate Brewery LLC,8475556082,Evanston,IL,60228,No
+C1317,Laurel Storage Co,8475556789,Evanston,IL,60221,No
+C1320,Ivy Warehouse Co,8605553425,Hartford,CT,06185,No
+C1321,Norwood Hotel LLC,6305554486,Naperville,IL,60563,No
+C1324,Old Mill Brewery,5085559290,Worcester,MA,01684,No
+C1327,Prairie Point Townhomes Co,6085558513,Madison,WI,53710,No
+C1330,Liberty Hotel Co,4145556980,Milwaukee,WI,53206,No
+C1331,Briar Storage Co,5085559557,Worcester,MA,01625,No
+C1332,Glenwood Church LLC,6085557314,Madison,WI,53794,No
+C1333,Liberty Senior Living,5085554576,Worcester,MA,01619,No
+C1334,Sycamore Golf Club LLC,6085558192,Madison,WI,53724,No
+C1336,Ashford Golf Club LLC,6175556016,Boston,MA,02121,No
+C1338,Hillcrest Business Center,9735558406,Newark,NJ,07167,No
+C1339,Ivy Golf Club,5085557510,Worcester,MA,01677,No
+C1341,Birchwood Business Center,6175550188,Boston,MA,02155,No
+C1342,Elm Street Business Center,6085550964,Madison,WI,53763,No
+C1343,Westfield Montessori School,8605554281,Hartford,CT,06124,No
+C1345,Parkside Senior Living Co,9735553264,Newark,NJ,07167,No
+C1346,Dogwood Senior Living LLC,8475559286,Evanston,IL,60210,No
+C1347,Sherwood Townhomes Co,3125555582,Chicago,IL,60659,Yes
+C1349,Meadowbrook Nursery,8475555534,Evanston,IL,60265,No
+C1350,Cedar Ridge Office Park LLC,9735559542,Newark,NJ,07150,No
+C1353,Ashford Hotel Inc,4145557306,Milwaukee,WI,53218,No
+C1354,Fox Hollow Medical Plaza Co,6085555235,Madison,WI,53728,No
+C1356,Ashford Condominiums,6175556621,Boston,MA,02125,No
+C1358,Linden Condominiums Inc,9735553670,Newark,NJ,07118,No
+C1361,Juniper Business Center,6175551883,Boston,MA,02162,No
+C1362,Prairie Point Storage Co,6085550648,Madison,WI,53729,No
+C1363,Oak Park Hotel Co,6085552000,Madison,WI,53727,No
+C1364,Dogwood Shopping Center Inc,4145551658,Milwaukee,WI,53266,No
+C1366,Linden Office Park Co,6175555345,Boston,MA,02110,No
+C1369,Union Square Medical Plaza,5085552232,Worcester,MA,01610,No
+C1372,Colonial Condominiums Co,8475552338,Evanston,IL,60282,No
+C1375,Riverside Church,6305556448,Naperville,IL,60524,No
+C1377,Harbor Apartments LLC,6175557739,Boston,MA,02123,No
+C1379,Redwood Nursery Co,6175559508,Boston,MA,02195,No
+C1382,Birchwood Church Inc,6175550289,Boston,MA,02107,No
+C1384,Hillcrest Warehouse,8475555977,Evanston,IL,60242,No
+C1385,Chestnut Office Park Co,3125558786,Chicago,IL,60667,No
+C1386,Orchard Condominiums Inc,8475555619,Evanston,IL,60252,No
+C1387,Riverside Medical Plaza Inc,8605558234,Hartford,CT,06131,No
+C1389,Cedar Ridge Business Center LLC,8475556958,Evanston,IL,60289,No
+C1391,Juniper Office Park Co,3125553823,Chicago,IL,60642,No
+C1393,Chestnut Business Center Co,8605554404,Hartford,CT,06164,No
+C1396,Liberty Golf Club Co,6305555908,Naperville,IL,60594,No
+C1399,Sandstone Condominiums LLC,3125550743,Chicago,IL,60660,No
+C1400,Spruce Office Park,5085550182,Worcester,MA,01628,No
+C1402,Chestnut Townhomes LLC,6175558094,Boston,MA,02141,No
+C1403,Sherwood Storage Inc,8475557755,Evanston,IL,60296,No
+C1406,Kingsley Apartments Inc,6175557751,Boston,MA,02144,No
+C1409,Stonebridge Hotel,9735550435,Newark,NJ,07125,No
+C1410,Mulberry Warehouse,8475553706,Evanston,IL,60260,No
+C1412,Glenwood Office Park Co,6085556901,Madison,WI,53729,No
+C1413,Norwood Church Co,6085551679,Madison,WI,53789,No
+C1416,Union Square Storage Inc,6305555498,Naperville,IL,60522,No
+C1417,Cedar Ridge Brewery,6175555545,Boston,MA,02183,No
+C1418,Liberty Warehouse,6175555956,Boston,MA,02103,No
+C1421,Woodland Senior Living Co,8605559440,Hartford,CT,06170,No
+C1424,Pine Hill Montessori School LLC,4145557793,Milwaukee,WI,53258,Yes
+C1426,Prairie Point Nursery Co,4145550468,Milwaukee,WI,53264,No
+C1429,Valley Golf Club,8475556305,Evanston,IL,60262,No
+C1432,Redwood Warehouse Inc,9735557062,Newark,NJ,07164,No
+C1435,Regency Office Park,9735551023,Newark,NJ,07191,No
+C1437,Glenwood Golf Club,3125556206,Chicago,IL,60690,Yes
+C1439,Pine Hill Business Center Co,8605557520,Hartford,CT,06135,No
+C1442,Old Mill Senior Living Inc,6085553076,Madison,WI,53728,No
+C1444,Sunset Townhomes Inc,5085555000,Worcester,MA,01602,No
+C1445,Westfield Hotel Inc,8605551613,Hartford,CT,06128,No
+C1446,Brookside Storage Co,8475551834,Evanston,IL,60274,No
+C1449,Redwood Office Park,6305557652,Naperville,IL,60503,No
+C1452,Regency Golf Club Inc,6085551378,Madison,WI,53783,No
+C1453,Glenwood Nursery,9735552604,Newark,NJ,07188,No
+C1456,Canal Nursery,6175551824,Boston,MA,02142,No
+C1457,Maple Grove Nursery LLC,3125552285,Chicago,IL,60611,Yes
+C1458,Mulberry Storage,5085557573,Worcester,MA,01677,No
+C1460,Eastgate Condominiums,5085556189,Worcester,MA,01610,No
+C1462,Colonial Shopping Center LLC,4145558390,Milwaukee,WI,53273,No
+C1464,Silver Lake Apartments,4145556149,Milwaukee,WI,53238,No
+C1467,Gateway Office Park LLC,6085554156,Madison,WI,53706,No
+C1470,Parkside Apartments LLC,6085559015,Madison,WI,53764,No
+C1471,Hawthorn Shopping Center Co,6175559789,Boston,MA,02128,No
+C1472,Laurel Medical Plaza Co,6085551632,Madison,WI,53722,No
+C1473,Bayview Nursery,9735553530,Newark,NJ,07141,No
+C1474,Maple Grove Church,8475551414,Evanston,IL,60253,No
+C1477,Regency Medical Plaza,6175559682,Boston,MA,02189,No
+C1480,Millbrook Warehouse Inc,3125559287,Chicago,IL,60637,No
+C1483,Northgate Storage,8475555539,Evanston,IL,60239,No
+C1486,Greenfield Medical Plaza Co,3125555282,Chicago,IL,60689,No
+C1489,Riverside Townhomes Co,6175555363,Boston,MA,02130,No
+C1490,Eastgate Medical Plaza Co,9735554698,Newark,NJ,07126,No
+C1491,Forest Glen Montessori School,9735553152,Newark,NJ,07170,No
+C1492,Norwood Shopping Center,5085551271,Worcester,MA,01623,No
+C1493,Canal Apartments Co,8605554661,Hartford,CT,06124,No
+C1494,Sandstone Brewery Co,6175552985,Boston,MA,02106,No
+C1497,Riverside Storage,9735557397,Newark,NJ,07148,No
+C1498,Millbrook Business Center LLC,9735558269,Newark,NJ,07102,No
+C1501,Juniper Apartments Inc,4145557052,Milwaukee,WI,53208,No
+C1503,Ashford Office Park LLC,9735553868,Newark,NJ,07117,No
+C1506,Chestnut Golf Club,3125552820,Chicago,IL,60683,Yes
+C1507,Hillcrest Hotel Inc,6175556571,Boston,MA,02109,No
+C1509,Eastgate Shopping Center Inc,6305557266,Naperville,IL,60525,No
+C1510,Laurel Church LLC,8475550818,Evanston,IL,60224,No
+C1511,Sherwood Condominiums Co,5085559249,Worcester,MA,01643,No
+C1513,Oak Park Shopping Center LLC,3125550783,Chicago,IL,60664,No
+C1514,Spruce Church Inc,6175555823,Boston,MA,02155,No
+C1517,Highland Nursery LLC,6305554441,Naperville,IL,60516,No
+C1518,Walnut Condominiums Co,3125558302,Chicago,IL,60699,No
+C1520,Ashford Medical Plaza Inc,3125559486,Chicago,IL,60627,No
+C1521,Copper Hill Condominiums Inc,6305554820,Naperville,IL,60573,No
+C1522,Norwood Townhomes Co,6085551978,Madison,WI,53732,No
+C1523,Maple Grove Storage LLC,9735559001,Newark,NJ,07102,No
+C1526,Cedar Ridge Warehouse,6175555312,Boston,MA,02116,No
+C1527,Tower Medical Plaza LLC,6175551349,Boston,MA,02199,No
+C1528,Summit Senior Living Co,8605550575,Hartford,CT,06134,No
+C1529,Ashford Senior Living,5085551199,Worcester,MA,01615,No
+C1531,Hawthorn Business Center Co,6305555740,Naperville,IL,60537,No
+C1534,Norwood Business Center Co,6085550881,Madison,WI,53763,No
+C1537,Bayview Hotel Inc,6085559695,Madison,WI,53796,No
+C1540,Tanglewood Medical Plaza Co,4145551051,Milwaukee,WI,53280,No
+C1541,Rosewood Montessori School Co,8475558940,Evanston,IL,60262,No
+C1543,Parkside Storage LLC,3125554652,Chicago,IL,60699,No
+C1544,Sycamore Storage Co,6305553813,Naperville,IL,60587,No
+C1547,Oak Park Senior Living,6305552354,Naperville,IL,60541,Yes
+C1549,Lakeview Storage Inc,6085553305,Madison,WI,53701,No
+C1551,Spruce Townhomes Inc,5085559503,Worcester,MA,01639,No
+C1552,Lakeview Senior Living,8475556193,Evanston,IL,60243,No
+C1553,Ridgeway Warehouse LLC,8475557245,Evanston,IL,60271,No
+C1554,Juniper Condominiums LLC,8475551860,Evanston,IL,60292,No
+C1555,Waterford Condominiums LLC,9735557412,Newark,NJ,07113,No
+C1556,Vista Office Park Inc,6305555222,Naperville,IL,60539,No
+C1557,Linden Golf Club Co,6085552318,Madison,WI,53748,No
+C1558,Copper Hill Church Inc,6305550498,Naperville,IL,60574,Yes
+C1561,Liberty Storage Co,3125559200,Chicago,IL,60605,No
+C1563,Forest Glen Office Park LLC,6175556436,Boston,MA,02149,No
+C1565,Linden Apartments,4145555845,Milwaukee,WI,53281,No
+C1567,Parkside Townhomes LLC,9735559264,Newark,NJ,07159,No
+C1568,Forest Glen Warehouse LLC,4145557667,Milwaukee,WI,53264,No
+C1570,Liberty Condominiums Co,6175550753,Boston,MA,02188,No
+C1571,Quarry Condominiums Co,8605554475,Hartford,CT,06148,No
+C1573,Woodland Brewery Co,3125558042,Chicago,IL,60606,No
+C1574,Kingsley Warehouse Co,6085554879,Madison,WI,53716,No
+C1576,Magnolia Office Park Co,6305551232,Naperville,IL,60590,Yes
+C1577,Juniper Townhomes Inc,8475559082,Evanston,IL,60220,No
+C1579,Copper Hill Hotel LLC,6175556207,Boston,MA,02131,No
+C1580,Carriage Business Center,6175555519,Boston,MA,02165,No
+C1581,Windsor Medical Plaza LLC,9735551741,Newark,NJ,07148,No
+C1583,Maple Grove Condominiums Co,6305555530,Naperville,IL,60501,No
+C1586,Glenwood Medical Plaza,6175553650,Boston,MA,02107,No
+C1589,Vista Condominiums,5085553168,Worcester,MA,01646,No
+C1591,Glenwood Senior Living,8605555417,Hartford,CT,06167,No
+C1593,Elm Street Hotel Co,6085556402,Madison,WI,53747,Yes
+C1596,Fairway Montessori School LLC,6085553467,Madison,WI,53721,No
+C1597,Waterford Golf Club Inc,5085557913,Worcester,MA,01614,No
+C1598,Clearwater Shopping Center Co,9735554220,Newark,NJ,07122,No
+C1601,Cedar Ridge Shopping Center Co,8605552799,Hartford,CT,06144,No
+C1602,Birchwood Hotel Co,8605558406,Hartford,CT,06175,No
+C1604,Copper Hill Montessori School Inc,3125550859,Chicago,IL,60614,No
+C1605,Harbor Senior Living Inc,6305557958,Naperville,IL,60559,No
+C1606,Hillcrest Senior Living LLC,6305554303,Naperville,IL,60535,No
+C1607,Kingsley Nursery Co,4145559347,Milwaukee,WI,53291,No
+C1608,Rosewood Golf Club Co,5085554602,Worcester,MA,01642,No
+C1611,Pebble Montessori School Inc,8605553599,Hartford,CT,06117,No
+C1614,Brookside Business Center Inc,5085558577,Worcester,MA,01643,No
+C1617,Pebble Church Co,6085550183,Madison,WI,53799,No
+C1620,Carriage Senior Living Co,4145554065,Milwaukee,WI,53273,No
+C1623,Fox Hollow Brewery,5085558914,Worcester,MA,01691,No
+C1627,Pebble Brewery LLC,8605558318,Hartford,CT,06187,No
+C1629,Laurel Warehouse Co,3125557834,Chicago,IL,60610,No
+C1630,Gateway Townhomes,6085552002,Madison,WI,53742,No
+C1631,Liberty Condominiums Co,4145550189,Milwaukee,WI,53212,No
+C1633,Oak Park Brewery Co,8475558703,Evanston,IL,60237,No
+C1635,Sunset Business Center Co,6305557425,Naperville,IL,60551,No
+C1637,Vista Nursery Co,4145551581,Milwaukee,WI,53232,No
+C1639,Eastgate Senior Living Co,8475553060,Evanston,IL,60211,No
+C1641,Sherwood Apartments LLC,9735555222,Newark,NJ,07148,No
+C1643,Sunset Hotel Inc,3125550643,Chicago,IL,60688,No
+C1646,Magnolia Business Center LLC,9735551993,Newark,NJ,07110,No
+C1649,Chestnut Senior Living,6175559428,Boston,MA,02182,No
+C1650,Dogwood Golf Club Inc,5085557772,Worcester,MA,01652,No
+C1651,Linden Business Center,8605556120,Hartford,CT,06167,No
+C1654,Briar Warehouse Co,6175556744,Boston,MA,02136,No
+C1657,Waterford Townhomes Co,5085556404,Worcester,MA,01687,No
+C1659,Northgate Hotel LLC,9735552318,Newark,NJ,07126,No
+C1660,Fairway Senior Living,4145554427,Milwaukee,WI,53231,No
+C1662,Colonial Medical Plaza LLC,8605551896,Hartford,CT,06192,No
+C1663,Windsor Church Inc,8605551045,Hartford,CT,06135,No
+C1666,Riverside Office Park LLC,6085552956,Madison,WI,53728,No
+C1669,Sterling Golf Club Inc,8475551863,Evanston,IL,60235,No
+C1670,Brookside Church Inc,3125552687,Chicago,IL,60661,No
+C1671,Clearwater Warehouse,4145558690,Milwaukee,WI,53282,No
+C1673,Highland Montessori School Co,4145557846,Milwaukee,WI,53217,Yes
+C1674,Mulberry Brewery LLC,6175555540,Boston,MA,02179,No
+C1675,Woodland Medical Plaza Inc,4145559459,Milwaukee,WI,53230,No
+C1676,Ivy Shopping Center LLC,6305555830,Naperville,IL,60593,No
+C1679,Fox Hollow Business Center,9735556835,Newark,NJ,07185,No
+C1682,Highland Warehouse Co,6085553441,Madison,WI,53701,No
+C1684,Kingsley Condominiums Co,4145558683,Milwaukee,WI,53209,No
+C1687,Union Square Brewery Co,6175553434,Boston,MA,02154,No
+C1689,Canal Golf Club Inc,3125552870,Chicago,IL,60655,No
+C1692,Crestview Nursery Co,6305556959,Naperville,IL,60533,No
+C1695,Old Mill Business Center Inc,3125558022,Chicago,IL,60648,No
+C1697,Riverside Senior Living Inc,6305558200,Naperville,IL,60512,No
+C1699,Windsor Shopping Center Co,6175557025,Boston,MA,02166,Yes
+C1702,Summit Brewery Inc,8475552863,Evanston,IL,60295,No
+C1705,Brookside Medical Plaza Co,3125556883,Chicago,IL,60641,No
+C1708,Westfield Storage Co,6175552435,Boston,MA,02140,No
+C1710,Westfield Storage LLC,3125559595,Chicago,IL,60619,No
+C1712,Gateway Medical Plaza Co,6305555593,Naperville,IL,60551,No
+C1715,Maple Grove Apartments Inc,4145552642,Milwaukee,WI,53227,No
+C1718,Highland Apartments Co,9735551344,Newark,NJ,07107,No
+C1721,Cedar Ridge Senior Living Co,3125559071,Chicago,IL,60676,Yes
+C1724,Regency Golf Club Co,4145553720,Milwaukee,WI,53221,No
+C1727,Mulberry Nursery Co,6175554455,Boston,MA,02142,No
+C1729,Briar Hotel Inc,8605558820,Hartford,CT,06128,No
+C1731,Old Mill Golf Club LLC,8475555119,Evanston,IL,60256,No
+C1732,Tanglewood Golf Club LLC,6305557023,Naperville,IL,60557,No
+C1733,Ivy Montessori School Co,5085558494,Worcester,MA,01668,No
+C1736,Stonebridge Nursery Co,6305554354,Naperville,IL,60505,No
+C1738,Union Square Apartments Co,6085552284,Madison,WI,53736,No
+C1739,Walnut Office Park LLC,9735551555,Newark,NJ,07150,No
+C1741,Chestnut Brewery LLC,6305557052,Naperville,IL,60583,Yes
+C1742,Oak Park Nursery LLC,4145555767,Milwaukee,WI,53234,No
+C1745,Tower Senior Living,6175558829,Boston,MA,02113,No
+C1746,Fairway Office Park LLC,9735556503,Newark,NJ,07171,No
+C1749,Carriage Apartments Co,4145554159,Milwaukee,WI,53234,No
+C1751,Prairie Point Office Park LLC,4145556269,Milwaukee,WI,53202,No
+C1754,Bayview Senior Living LLC,6305551652,Naperville,IL,60540,No
+C1755,Brookside Apartments LLC,3125557680,Chicago,IL,60695,No
+C1757,Sherwood Montessori School Inc,3125556625,Chicago,IL,60625,No
+C1760,Briar Office Park LLC,5085556545,Worcester,MA,01661,No
+C1761,Granite Church LLC,4145557171,Milwaukee,WI,53264,No
+C1763,Silver Lake Brewery Co,6085558133,Madison,WI,53742,No
+C1766,Crestview Medical Plaza,6085558143,Madison,WI,53783,No
+C1768,Beacon Apartments LLC,6085552783,Madison,WI,53704,No
+C1771,Liberty Church LLC,4145556902,Milwaukee,WI,53283,No
+C1773,Redwood Apartments Co,6085553322,Madison,WI,53726,No
+C1776,Ashford Apartments LLC,6085550847,Madison,WI,53732,No
+C1778,Sandstone Senior Living Inc,6305557971,Naperville,IL,60546,No
+C1779,Ivy Townhomes LLC,8475553549,Evanston,IL,60209,No
+C1780,Tower Shopping Center Co,9735551193,Newark,NJ,07149,No
+C1782,Mulberry Montessori School LLC,5085555721,Worcester,MA,01641,No
+C1785,Northgate Medical Plaza Inc,5085555065,Worcester,MA,01644,No
+C1788,Hawthorn Medical Plaza,6085551743,Madison,WI,53722,No
+C1790,Willow Creek Business Center LLC,6085552288,Madison,WI,53797,No
+C1791,Westfield Townhomes Inc,5085550563,Worcester,MA,01615,No
+C1794,Beacon Business Center Co,8605550389,Hartford,CT,06112,No
+C1796,Colonial Apartments Co,8605558907,Hartford,CT,06187,No
+C1798,Stonebridge Condominiums,6085556119,Madison,WI,53786,No
+C1799,Linden Storage,4145551150,Milwaukee,WI,53229,No
+C1802,Harbor Montessori School Co,9735554584,Newark,NJ,07122,No
+C1805,Bayview Shopping Center LLC,8605559161,Hartford,CT,06193,No
+C1807,Elm Street Nursery Inc,8475558036,Evanston,IL,60287,No
+C1808,Lakeview Office Park Co,6305556050,Naperville,IL,60519,No
+C1810,Ivy Office Park Co,4145556811,Milwaukee,WI,53248,No
+C1811,Lakeview Nursery,4145555243,Milwaukee,WI,53233,No
+C1814,Meadowbrook Storage Inc,5085555552,Worcester,MA,01621,No
+C1816,Tanglewood Business Center Inc,6175558749,Boston,MA,02133,No
+C1818,Redwood Church Co,5085559053,Worcester,MA,01622,No
+C1821,Brookside Warehouse,3125554060,Chicago,IL,60630,No
+C1824,Valley Condominiums LLC,5085552338,Worcester,MA,01622,No
+C1827,Stonebridge Montessori School,8475551317,Evanston,IL,60272,No
+C1830,Copper Hill Storage Co,8605551484,Hartford,CT,06122,No
+C1832,Stonebridge Church,9735559679,Newark,NJ,07132,No
+C1833,Eastgate Golf Club LLC,6305557391,Naperville,IL,60585,No
+C1835,Laurel Condominiums Inc,8605550746,Hartford,CT,06146,No
+C1837,Granite Business Center Inc,6305552124,Naperville,IL,60545,No
+C1840,Stonebridge Warehouse LLC,8605558078,Hartford,CT,06130,No
+C1843,Pebble Townhomes LLC,6085555974,Madison,WI,53702,No
+C1845,Sycamore Business Center LLC,4145551060,Milwaukee,WI,53232,No
+C1846,Carriage Brewery Inc,6085556354,Madison,WI,53763,No
+C1851,Colonial Golf Club Co,4145558832,Milwaukee,WI,53264,No
+C1853,Windsor Warehouse Inc,8475551412,Evanston,IL,60236,No
+C1855,Sandstone Storage LLC,8605557599,Hartford,CT,06181,No
+C1856,Sycamore Shopping Center Co,6085555635,Madison,WI,53713,No
+C1858,Canal Condominiums Inc,8605555873,Hartford,CT,06148,No
+C1861,Pine Hill Church,6085551591,Madison,WI,53736,No
+C1862,Spruce Medical Plaza Co,9735555173,Newark,NJ,07104,No
+C1864,Laurel Townhomes LLC,9735557452,Newark,NJ,07193,No
+C1866,Westfield Church Co,8475554971,Evanston,IL,60274,No
+C1869,Hillcrest Townhomes,3125554241,Chicago,IL,60679,No
+C1870,Elm Street Medical Plaza Inc,4145557116,Milwaukee,WI,53275,No
+C1871,Bayview Storage Co,8605557204,Hartford,CT,06190,No
+C1873,Hawthorn Apartments,6175550922,Boston,MA,02187,No
+C1876,Pebble Hotel Inc,6175555454,Boston,MA,02134,No
+C1878,Quarry Apartments LLC,6175559861,Boston,MA,02136,No
+C1881,Forest Glen Storage Co,9735555737,Newark,NJ,07116,No
+C1883,Briar Business Center Inc,9735557548,Newark,NJ,07161,No
+C1886,Sandstone Apartments,4145555721,Milwaukee,WI,53277,No
+C1889,Regency Shopping Center Co,4145552769,Milwaukee,WI,53261,No
+C1892,Ivy Storage Inc,9735556045,Newark,NJ,07191,No
+C1893,Magnolia Hotel Co,6085550755,Madison,WI,53743,No
+C1895,Northgate Warehouse,3125557285,Chicago,IL,60686,No
+C1897,Pebble Nursery Co,6175557502,Boston,MA,02138,No
+C1899,Greenfield Warehouse Inc,6175558526,Boston,MA,02111,No
+C1900,Granite Condominiums Inc,9735550969,Newark,NJ,07148,No
+C1903,Maple Grove Business Center Inc,4145551715,Milwaukee,WI,53241,No
+C1905,Highland Shopping Center,8605550429,Hartford,CT,06143,Yes
+C1907,Birchwood Shopping Center,6175559948,Boston,MA,02178,No
+C1908,Briar Golf Club Inc,6305559735,Naperville,IL,60560,No
+C1909,Heritage Medical Plaza Inc,6175556137,Boston,MA,02106,No
+C1911,Linden Medical Plaza,9735550778,Newark,NJ,07115,Yes
+C1914,Waterford Medical Plaza Inc,5085554632,Worcester,MA,01632,No
+C1915,Tanglewood Church LLC,3125550433,Chicago,IL,60625,No
+C1917,Ashford Shopping Center LLC,3125557379,Chicago,IL,60667,No
+C1920,Laurel Golf Club Inc,6175558038,Boston,MA,02176,No
+C1922,Sunset Golf Club LLC,3125553178,Chicago,IL,60610,No
+C1924,Regency Montessori School,6175558327,Boston,MA,02167,No
+C1926,Oak Park Condominiums,9735558426,Newark,NJ,07157,Yes
+C1928,Spruce Condominiums LLC,5085550740,Worcester,MA,01669,No
+C1931,Willow Creek Brewery,6085552132,Madison,WI,53756,No
+C1932,Summit Warehouse,6305550440,Naperville,IL,60541,No
+C1934,Woodland Warehouse Inc,9735553325,Newark,NJ,07138,No
+C1935,Kingsley Montessori School,9735559072,Newark,NJ,07105,No
+C1937,Clearwater Medical Plaza,8605558474,Hartford,CT,06122,No
+C1938,Tower Apartments,5085554143,Worcester,MA,01620,No
+C1940,Granite Office Park,4145557265,Milwaukee,WI,53231,No
+C1942,Waterford Church Inc,6175557789,Boston,MA,02162,No
+C1944,Carriage Shopping Center Co,3125550142,Chicago,IL,60613,No
+C1945,Old Mill Warehouse Co,6305555770,Naperville,IL,60526,No
+C1946,Oak Park Church LLC,4145550215,Milwaukee,WI,53270,No
+C1947,Sterling Townhomes LLC,3125555852,Chicago,IL,60656,No
+C1948,Sycamore Church,8605552213,Hartford,CT,06138,No
+C1949,Harbor Brewery Co,3125553946,Chicago,IL,60622,No
+C1952,Briar Condominiums Co,8475557764,Evanston,IL,60208,No
+C1953,Sherwood Senior Living,3125556906,Chicago,IL,60654,No
+C1956,Glenwood Warehouse Co,3125550599,Chicago,IL,60673,No
+C1957,Colonial Hotel LLC,5085557778,Worcester,MA,01642,No
+C1958,Heritage Shopping Center LLC,4145555769,Milwaukee,WI,53247,No
+C1961,Eastgate Hotel Co,5085555382,Worcester,MA,01653,No
+C1964,Parkside Office Park Co,8605552060,Hartford,CT,06117,No
+C1967,Copper Hill Office Park,9735559117,Newark,NJ,07117,No
+C1968,Copper Hill Senior Living Co,8475554125,Evanston,IL,60232,No
+C1969,Oak Park Office Park LLC,9735551203,Newark,NJ,07182,No
+C1970,Millbrook Nursery,4145553291,Milwaukee,WI,53289,No
+C1971,Vista Warehouse Inc,6085558671,Madison,WI,53702,Yes
+C1972,Ridgeway Nursery Inc,4145551024,Milwaukee,WI,53230,No
+C1975,Ridgeway Condominiums Co,9735550703,Newark,NJ,07134,No
+C1977,Meadowbrook Montessori School,9735552719,Newark,NJ,07103,No
+C1980,Fox Hollow Nursery Co,6085559551,Madison,WI,53797,No
+C1983,Harbor Hotel,8605557108,Hartford,CT,06199,No
+C1984,Birchwood Golf Club LLC,6085554538,Madison,WI,53751,No
+C1986,Tower Office Park LLC,3125555868,Chicago,IL,60607,No
+C1987,Spruce Hotel Co,5085559653,Worcester,MA,01620,No
+C1991,Elm Street Golf Club Inc,4145559995,Milwaukee,WI,53232,No
+C1992,Tanglewood Shopping Center,9735554131,Newark,NJ,07151,No
+C1993,Fox Hollow Storage Inc,3125554665,Chicago,IL,60677,No
+C1994,Laurel Montessori School Co,8475551052,Evanston,IL,60282,No
+C1997,Millbrook Shopping Center Inc,4145555285,Milwaukee,WI,53264,No
+C2000,Beacon Golf Club Inc,6085554833,Madison,WI,53793,No
+C2002,Hawthorn Office Park,5085556076,Worcester,MA,01674,No
+C2003,Magnolia Golf Club Co,8475551031,Evanston,IL,60291,No
+C2006,Valley Hotel Co,8475558301,Evanston,IL,60288,No
+C2008,Clearwater Business Center,6305555883,Naperville,IL,60506,No
+C2011,Regency Senior Living LLC,6175550575,Boston,MA,02134,No
+C2013,Crestview Storage Co,6085551823,Madison,WI,53797,No
+C2015,Highland Montessori School Inc,6175554063,Boston,MA,02107,No
+C2016,Oak Park Storage Inc,4145557151,Milwaukee,WI,53223,No
+C2018,Heritage Apartments,9735553929,Newark,NJ,07181,No
+C2021,Dogwood Montessori School Co,6305552021,Naperville,IL,60520,No
+C2024,Chestnut Shopping Center Co,6175559514,Boston,MA,02140,No
+C2026,Magnolia Senior Living LLC,6175559102,Boston,MA,02141,No
+C2028,Highland Golf Club,9735552861,Newark,NJ,07171,No
+C2030,Redwood Senior Living LLC,6085551781,Madison,WI,53761,No
+C2033,Spruce Brewery Inc,6305551809,Naperville,IL,60516,No
+C2034,Tanglewood Hotel Inc,8475556948,Evanston,IL,60287,No
+C2036,Sterling Senior Living LLC,6085553381,Madison,WI,53744,No
+C2038,Carriage Townhomes,3125554963,Chicago,IL,60635,No
+C2041,Rosewood Condominiums Co,5085552674,Worcester,MA,01652,No
+C2044,Colonial Warehouse Co,3125558326,Chicago,IL,60628,No
+C2047,Tower Townhomes,6175557236,Boston,MA,02114,No
+C2049,Ivy Church Co,5085557565,Worcester,MA,01607,No
+C2052,Beacon Warehouse LLC,3125555860,Chicago,IL,60624,No
+C2055,Sunset Warehouse LLC,4145550570,Milwaukee,WI,53291,No
+C2056,Sunset Storage Co,6175558482,Boston,MA,02171,No
+C2058,Fox Hollow Church Inc,8605555784,Hartford,CT,06177,No
+C2059,Elm Street Brewery,3125554462,Chicago,IL,60683,No
+C2061,Millbrook Townhomes Co,4145556286,Milwaukee,WI,53248,No
+C2062,Norwood Nursery Inc,5085555218,Worcester,MA,01643,No
+C2065,Sycamore Medical Plaza Co,5085554815,Worcester,MA,01619,No
+C2067,Highland Brewery Co,3125555652,Chicago,IL,60694,No
+C2070,Union Square Senior Living,8475552538,Evanston,IL,60211,No
+C2072,Gateway Brewery LLC,6305559253,Naperville,IL,60547,No
+C2075,Rosewood Warehouse LLC,8605556737,Hartford,CT,06126,No
+C2077,Regency Business Center LLC,6305551517,Naperville,IL,60599,No
+C2078,Harbor Nursery LLC,8475555676,Evanston,IL,60254,No
+C2079,Fairway Townhomes Co,4145552418,Milwaukee,WI,53201,No
+C2082,Liberty Business Center Co,6175550676,Boston,MA,02135,No
+C2084,Kingsley Medical Plaza Inc,6085555844,Madison,WI,53731,No
+C2085,Sherwood Shopping Center LLC,4145555238,Milwaukee,WI,53245,No
+C2086,Copper Hill Medical Plaza Inc,3125555673,Chicago,IL,60617,No
+C2087,Parkside Hotel LLC,8475550409,Evanston,IL,60277,No
+C2090,Pebble Warehouse Co,9735558526,Newark,NJ,07127,No
+C2093,Laurel Apartments Co,6305557919,Naperville,IL,60545,No
+C2094,Parkside Nursery LLC,8475552071,Evanston,IL,60291,No
+C2096,Juniper Storage,5085555652,Worcester,MA,01601,No
+C2099,Greenfield Nursery Inc,8475551992,Evanston,IL,60262,No
+C2101,Pine Hill Senior Living Co,6305550600,Naperville,IL,60536,No
+C2104,Norwood Brewery Inc,4145558419,Milwaukee,WI,53236,No
+C2107,Gateway Condominiums Co,3125552781,Chicago,IL,60609,No
+C2110,Juniper Nursery,6305559543,Naperville,IL,60590,No
+C2112,Cedar Ridge Golf Club Co,6175550387,Boston,MA,02158,No
+C2115,Orchard Medical Plaza,6085551773,Madison,WI,53786,No
+C2116,Carriage Church LLC,9735551526,Newark,NJ,07198,No
+C2117,Carriage Condominiums LLC,8475557231,Evanston,IL,60280,No
+C2119,Pebble Medical Plaza Co,4145553767,Milwaukee,WI,53222,No
+C2121,Orchard Business Center LLC,6085551197,Madison,WI,53762,No
+C2124,Elm Street Storage,6305550896,Naperville,IL,60503,No
+C2126,Heritage Townhomes Co,9735556302,Newark,NJ,07107,No
+C2127,Pine Hill Office Park,8605552307,Hartford,CT,06118,No
+C2129,Sycamore Montessori School LLC,6085553868,Madison,WI,53793,No
+C2131,Willow Creek Office Park Co,4145554912,Milwaukee,WI,53255,No
+C2134,Fairway Brewery LLC,6175553591,Boston,MA,02134,No
+C2137,Redwood Shopping Center,4145556672,Milwaukee,WI,53226,No
+C2140,Norwood Medical Plaza LLC,8475552959,Evanston,IL,60258,No
+C2143,Ridgeway Senior Living LLC,9735555901,Newark,NJ,07157,No
+C2144,Millbrook Medical Plaza,8605554422,Hartford,CT,06102,No
+C2147,Union Square Business Center LLC,6085554036,Madison,WI,53771,No
+C2150,Walnut Brewery,6175553537,Boston,MA,02148,No
+C2152,Juniper Montessori School LLC,6085559252,Madison,WI,53701,No
+C2153,Waterford Brewery Co,6175552368,Boston,MA,02184,No
+C2155,Fox Hollow Office Park,8475558873,Evanston,IL,60276,No
+C2157,Orchard Brewery,4145553875,Milwaukee,WI,53234,No
+C2159,Gateway Shopping Center Inc,8605550064,Hartford,CT,06124,No
+C2161,Orchard Office Park LLC,3125553615,Chicago,IL,60657,Yes
+C2163,Eastgate Townhomes,5085554768,Worcester,MA,01622,Yes
+C2165,Lakeview Business Center LLC,8605550241,Hartford,CT,06173,Yes
+C2168,Woodland Business Center Inc,5085558788,Worcester,MA,01612,No
+C2169,Bayview Medical Plaza,3125556800,Chicago,IL,60664,No
+C2172,Canal Storage LLC,8605555447,Hartford,CT,06172,Yes
+C2174,Meadowbrook Golf Club LLC,6085551081,Madison,WI,53780,No
+C2175,Regency Storage LLC,6085550368,Madison,WI,53789,No
+C2176,Prairie Point Church Inc,3125554610,Chicago,IL,60631,No
+C2179,Sunset Medical Plaza Inc,3125551286,Chicago,IL,60607,Yes
+C2182,Harbor Townhomes Co,9735553013,Newark,NJ,07194,No
+C2184,Gateway Nursery Inc,9735551038,Newark,NJ,07111,Yes
+C2185,Northgate Nursery Inc,4145551489,Milwaukee,WI,53203,No
+C2187,Forest Glen Hotel Inc,8475557091,Evanston,IL,60228,Yes
+C2188,Windsor Townhomes Inc,6305553637,Naperville,IL,60548,No
+C2191,Highland Townhomes,6175553566,Boston,MA,02159,No
+C2193,Sandstone Church,5085557426,Worcester,MA,01654,No
+C2195,Tower Nursery Inc,6085552082,Madison,WI,53712,No
+C2198,Pine Hill Apartments LLC,8475552101,Evanston,IL,60254,No
+C2200,Valley Shopping Center Co,6085554499,Madison,WI,53710,No
+C2201,Greenfield Condominiums,8605552180,Hartford,CT,06180,No
+C2204,Orchard Apartments,4145552401,Milwaukee,WI,53203,No
+C2205,Woodland Condominiums Inc,4145555473,Milwaukee,WI,53218,Yes
+C2207,Briar Montessori School Inc,9735551391,Newark,NJ,07156,No
+C2210,Elm Street Townhomes LLC,3125553502,Chicago,IL,60657,No
+C2211,Fairway Shopping Center LLC,3125553415,Chicago,IL,60693,No
+C2212,Brookside Shopping Center Inc,6085551737,Madison,WI,53792,No
+C2215,Harbor Church Co,4145555180,Milwaukee,WI,53257,No
+C2218,Walnut Business Center,6175550039,Boston,MA,02136,No
+C2222,Forest Glen Golf Club,4145558956,Milwaukee,WI,53235,No
+C2225,Beacon Senior Living Co,3125558550,Chicago,IL,60632,No
+C2228,Parkside Warehouse Inc,6175558549,Boston,MA,02196,No
+C2230,Greenfield Business Center LLC,8475552110,Evanston,IL,60219,No
+C2232,Northgate Office Park Co,9735552239,Newark,NJ,07150,Yes
+C2235,Canal Medical Plaza,8605550273,Hartford,CT,06136,No
+C2236,Tower Business Center,6175550239,Boston,MA,02188,No
+C2239,Willow Creek Shopping Center Co,9735558563,Newark,NJ,07174,No
+C2240,Quarry Medical Plaza,9735551815,Newark,NJ,07165,No
+C2241,Bayview Golf Club LLC,6175553676,Boston,MA,02141,No
+C2243,Chestnut Montessori School,6305555686,Naperville,IL,60541,No
+C2246,Silver Lake Medical Plaza Inc,6175551128,Boston,MA,02107,No
+C2248,Orchard Senior Living Co,4145556456,Milwaukee,WI,53216,No
+C2251,Liberty Medical Plaza LLC,8475555207,Evanston,IL,60223,No
+C2252,Quarry Hotel Co,3125556293,Chicago,IL,60611,No
+C2253,Briar Medical Plaza Inc,5085555627,Worcester,MA,01656,No
+C2254,Silver Lake Golf Club Inc,6305557293,Naperville,IL,60508,No
+C2257,Sycamore Apartments Inc,9735551048,Newark,NJ,07198,No
+C2259,Northgate Condominiums Co,3125557551,Chicago,IL,60651,No
+C2261,Juniper Brewery Inc,6305553393,Naperville,IL,60588,No
+C2264,Kingsley Hotel Inc,8475556201,Evanston,IL,60274,No
+C2266,Chestnut Medical Plaza Co,5085559588,Worcester,MA,01650,No
+C2269,Riverside Montessori School,9735551911,Newark,NJ,07138,No
+C2272,Maple Grove Brewery,6175550830,Boston,MA,02182,No
+C2274,Riverside Shopping Center Inc,3125557295,Chicago,IL,60698,No
+C2277,Westfield Office Park Co,8475556126,Evanston,IL,60246,Yes
+C2280,Norwood Apartments LLC,6085558637,Madison,WI,53726,No
+C2283,Parkside Medical Plaza Co,6175552794,Boston,MA,02139,No
+C2286,Waterford Business Center Inc,3125552402,Chicago,IL,60688,No
+C2288,Clearwater Golf Club Co,6305552945,Naperville,IL,60524,No
+C2291,Sandstone Shopping Center Co,8475556411,Evanston,IL,60228,No
+C2293,Magnolia Storage LLC,4145557947,Milwaukee,WI,53219,No
+C2295,Prairie Point Hotel,9735551954,Newark,NJ,07161,No
+C2298,Chestnut Church,5085553783,Worcester,MA,01628,No
+C2301,Kingsley Church,3125554259,Chicago,IL,60684,No
+C2303,Westfield Shopping Center Inc,6305559487,Naperville,IL,60513,No
+C2304,Prairie Point Brewery,9735555223,Newark,NJ,07197,No
+C2307,Granite Shopping Center Co,8475551756,Evanston,IL,60210,No
+C2309,Glenwood Condominiums LLC,8605558782,Hartford,CT,06194,No
+C2312,Sycamore Senior Living,5085555871,Worcester,MA,01628,No
+C2313,Ashford Business Center Co,3125553448,Chicago,IL,60699,No
+C2315,Stonebridge Medical Plaza,6175556026,Boston,MA,02191,No
+C2317,Fox Hollow Warehouse Inc,4145555808,Milwaukee,WI,53245,No
+C2319,Kingsley Storage Co,8605558853,Hartford,CT,06143,No
+C2322,Silver Lake Church LLC,3125559679,Chicago,IL,60610,No
+C2323,Tanglewood Townhomes Co,6085559007,Madison,WI,53746,No
+C2326,Millbrook Brewery Co,9735557316,Newark,NJ,07105,No
+C2327,Clearwater Church Co,8475554044,Evanston,IL,60242,No
+C2330,Glenwood Apartments Co,6175556859,Boston,MA,02187,No
+C2333,Gateway Storage,6085556261,Madison,WI,53722,No
+C2336,Kingsley Business Center LLC,4145558882,Milwaukee,WI,53208,No
+C2337,Dogwood Apartments Inc,6175557138,Boston,MA,02166,No
+C2338,Regency Warehouse,8475559832,Evanston,IL,60232,No
+C2340,Valley Hotel,6305552099,Naperville,IL,60550,No
+C2343,Copper Hill Brewery Co,6175555936,Boston,MA,02194,Yes
+C2346,Quarry Business Center Co,6085553350,Madison,WI,53729,No
+C2347,Laurel Shopping Center LLC,9735551963,Newark,NJ,07170,No
+C2350,Cedar Ridge Townhomes Co,3125559417,Chicago,IL,60678,No
+C2351,Hawthorn Townhomes LLC,9735558235,Newark,NJ,07188,No
+C2354,Colonial Nursery Inc,6085558999,Madison,WI,53759,No
+C2355,Prairie Point Condominiums Inc,8605555936,Hartford,CT,06148,No
+C2357,Regency Nursery LLC,9735558548,Newark,NJ,07161,No
+C2360,Summit Condominiums Inc,6305559384,Naperville,IL,60589,No
+C2361,Harbor Shopping Center LLC,3125559164,Chicago,IL,60617,Yes
+C2362,Dogwood Brewery Inc,6305556989,Naperville,IL,60523,No
+C2364,Magnolia Church LLC,9735553509,Newark,NJ,07177,No
+C2365,Linden Shopping Center Inc,3125551812,Chicago,IL,60630,No
+C2367,Lakeview Church LLC,9735554878,Newark,NJ,07195,No
+C2369,Ivy Medical Plaza LLC,4145556281,Milwaukee,WI,53253,No
+C2372,Lakeview Office Park,6085558471,Madison,WI,53764,No
+C2373,Valley Montessori School LLC,8475551335,Evanston,IL,60287,No
+C2376,Valley Warehouse LLC,9735551578,Newark,NJ,07147,Yes
+C2378,Briar Apartments Co,8605551528,Hartford,CT,06105,No
+C2381,Woodland Townhomes Inc,8475552518,Evanston,IL,60259,No
+C2382,Millbrook Church,6175550375,Boston,MA,02116,No
+C2384,Gateway Golf Club Co,6175552840,Boston,MA,02127,No
+C2386,Cedar Ridge Montessori School Co,8605558609,Hartford,CT,06194,No
+C2388,Greenfield Shopping Center,6175552489,Boston,MA,02183,No
+C2391,Birchwood Office Park,6175553429,Boston,MA,02194,No
+C2394,Ashford Warehouse Co,6085551321,Madison,WI,53714,No
+C2396,Elm Street Montessori School LLC,9735552635,Newark,NJ,07137,No
+C2397,Westfield Warehouse Inc,5085554689,Worcester,MA,01634,No
+C2398,Meadowbrook Shopping Center Inc,6175559791,Boston,MA,02160,No
+C2400,Sunset Senior Living LLC,5085556219,Worcester,MA,01624,No
+C2401,Meadowbrook Church Co,6305556930,Naperville,IL,60534,No
+C2402,Tanglewood Condominiums Inc,8605558799,Hartford,CT,06171,No
+C2403,Mulberry Condominiums LLC,6175553506,Boston,MA,02130,No
+C2406,Birchwood Townhomes,4145557727,Milwaukee,WI,53257,No
+C2409,Waterford Office Park Inc,6305551950,Naperville,IL,60509,No
+C2411,Forest Glen Church LLC,3125559629,Chicago,IL,60664,No
+C2413,Oak Park Medical Plaza LLC,4145554377,Milwaukee,WI,53230,No
+C2416,Pebble Shopping Center Co,4145552574,Milwaukee,WI,53271,No
+C2418,Quarry Townhomes,6305552069,Naperville,IL,60509,No
+C2419,Eastgate Apartments LLC,3125553136,Chicago,IL,60638,No
+C2421,Orchard Storage Inc,5085556754,Worcester,MA,01648,No
+C2423,Ridgeway Hotel LLC,4145553433,Milwaukee,WI,53260,No
+C2425,Harbor Office Park LLC,4145554502,Milwaukee,WI,53216,No
+C2428,Riverside Condominiums Inc,6305552701,Naperville,IL,60512,No
+C2431,Fox Hollow Hotel LLC,8605551654,Hartford,CT,06135,No
+C2434,Laurel Nursery,6305553168,Naperville,IL,60523,No
+C2436,Summit Office Park LLC,8475552328,Evanston,IL,60290,No
+C2439,Magnolia Montessori School Inc,3125551658,Chicago,IL,60656,No
+C2440,Hawthorn Senior Living Inc,6305558872,Naperville,IL,60573,No
+C2441,Crestview Apartments Co,6175551545,Boston,MA,02145,No
+C2444,Regency Church,9735558756,Newark,NJ,07150,No
+C2445,Ashford Storage Co,8475554352,Evanston,IL,60282,No
+C2446,Sunset Condominiums Inc,6175559996,Boston,MA,02147,No
+C2449,Oak Park Warehouse LLC,5085551664,Worcester,MA,01601,No
+C2452,Ridgeway Apartments LLC,8475551084,Evanston,IL,60252,No
+C2454,Granite Medical Plaza Co,8605556325,Hartford,CT,06165,No
+C2455,Forest Glen Shopping Center LLC,8475553064,Evanston,IL,60228,No
+C2458,Windsor Storage,4145554802,Milwaukee,WI,53299,No
+C2461,Union Square Church Co,6305558490,Naperville,IL,60564,No
+C2462,Dogwood Townhomes Inc,3125555093,Chicago,IL,60615,No
+C2464,Valley Brewery Inc,6175558117,Boston,MA,02179,No
+C2465,Redwood Golf Club Inc,6175559552,Boston,MA,02181,No
+C2466,Linden Brewery,3125554013,Chicago,IL,60644,No
+C2469,Liberty Nursery Co,6085550012,Madison,WI,53725,No
+C2470,Dogwood Nursery LLC,6175552133,Boston,MA,02149,Yes
+C2473,Copper Hill Warehouse,3125551298,Chicago,IL,60669,No
+C2474,Valley Business Center LLC,6175559556,Boston,MA,02144,No
+C2476,Riverside Business Center,6085554016,Madison,WI,53795,No
+C2478,Willow Creek Apartments Co,6175551086,Boston,MA,02134,No
+C2481,Woodland Church Co,8475552900,Evanston,IL,60208,No
+C2483,Norwood Senior Living Co,3125550593,Chicago,IL,60627,No
+C2486,Beacon Townhomes,3125552785,Chicago,IL,60635,No
+C2488,Ivy Nursery,6085551119,Madison,WI,53755,No
+C2489,Mulberry Office Park,6085556276,Madison,WI,53754,No
+C2491,Mulberry Apartments Co,9735554862,Newark,NJ,07141,No
+C2493,Rosewood Business Center Inc,6175557262,Boston,MA,02134,No
+C2495,Chestnut Apartments Inc,8475558942,Evanston,IL,60289,Yes
+C2496,Harbor Hotel LLC,6085552342,Madison,WI,53747,No
+C2497,Beacon Shopping Center Co,5085556027,Worcester,MA,01622,No
+C2498,Windsor Montessori School LLC,6175558048,Boston,MA,02195,No
+C2501,Summit Townhomes,4145556785,Milwaukee,WI,53223,No
+C2502,Birchwood Apartments LLC,3125553523,Chicago,IL,60687,Yes
+C2504,Granite Nursery Inc,5085551337,Worcester,MA,01689,No
+C2505,Tower Montessori School,6175559756,Boston,MA,02197,No
+C2506,Hillcrest Office Park LLC,9735553457,Newark,NJ,07150,No
+C2508,Carriage Storage LLC,4145555436,Milwaukee,WI,53241,Yes
+C2510,Eastgate Office Park LLC,3125553354,Chicago,IL,60621,No
+C2511,Vista Brewery,9735552585,Newark,NJ,07193,No
+C2517,Canal Business Center Inc,4145556310,Milwaukee,WI,53201,No
+C2520,Westfield Nursery,8605559581,Hartford,CT,06159,No
+C2523,Old Mill Montessori School LLC,3125558777,Chicago,IL,60654,No
+C2526,Birchwood Warehouse,4145559761,Milwaukee,WI,53247,No
+C2527,Orchard Nursery Inc,3125552202,Chicago,IL,60669,Yes
+C2530,Sherwood Nursery LLC,9735550623,Newark,NJ,07193,No
+C2532,Vista Hotel LLC,8475556631,Evanston,IL,60222,No
+C2533,Walnut Church,3125558582,Chicago,IL,60652,No
+C2534,Copper Hill Apartments Inc,4145552146,Milwaukee,WI,53227,No
+C2536,Juniper Shopping Center LLC,6085556080,Madison,WI,53762,No
+C2538,Bayview Brewery,6085552729,Madison,WI,53767,No
+C2541,Norwood Townhomes Co,3125555583,Chicago,IL,60610,No
+C2542,Harbor Medical Plaza Co,3125558839,Chicago,IL,60671,No
+C2544,Colonial Brewery LLC,6175559375,Boston,MA,02183,No
+C2546,Hillcrest Condominiums Inc,6175552078,Boston,MA,02178,No
+C2547,Northgate Senior Living Co,5085559400,Worcester,MA,01685,No
+C2548,Old Mill Office Park Inc,5085559552,Worcester,MA,01638,No
+C2550,Carriage Office Park,5085557093,Worcester,MA,01669,No
+C2552,Sterling Business Center Co,6175551702,Boston,MA,02113,No
+C2554,Greenfield Townhomes,8475553439,Evanston,IL,60222,No
+C2556,Cedar Ridge Hotel Co,5085554378,Worcester,MA,01680,No
+C2557,Highland Office Park LLC,6305557045,Naperville,IL,60534,No
+C2560,Tanglewood Brewery Co,8475554880,Evanston,IL,60282,No
+C2562,Silver Lake Storage Co,4145559717,Milwaukee,WI,53278,No
+C2565,Laurel Brewery,6085552926,Madison,WI,53757,No
+C2567,Liberty Shopping Center Inc,3125557568,Chicago,IL,60642,No
+C2568,Valley Apartments Co,6305552921,Naperville,IL,60501,No
+C2569,Tower Brewery Inc,4145556399,Milwaukee,WI,53290,No
+C2571,Orchard Golf Club LLC,8475553219,Evanston,IL,60219,No
+C2572,Heritage Nursery Inc,5085557355,Worcester,MA,01641,No
+C2574,Colonial Church,9735558242,Newark,NJ,07173,No
+C2575,Hawthorn Montessori School Inc,4145552926,Milwaukee,WI,53261,No
+C2576,Vista Montessori School Inc,6085551961,Madison,WI,53720,No
+C2577,Eastgate Business Center Co,4145556365,Milwaukee,WI,53237,No
+C2579,Waterford Nursery LLC,6175552696,Boston,MA,02106,No
+C2582,Sycamore Warehouse Inc,9735556979,Newark,NJ,07190,No
+C2585,Forest Glen Nursery Co,3125557370,Chicago,IL,60620,No
+C2586,Woodland Business Center LLC,4145554346,Milwaukee,WI,53213,Yes
+C2589,Elm Street Warehouse LLC,6085557167,Madison,WI,53712,No
+C2590,Parkside Golf Club Co,4145556868,Milwaukee,WI,53269,Yes
+C2592,Valley Storage LLC,4145551864,Milwaukee,WI,53215,No
+C2594,Beacon Hotel Co,6085550416,Madison,WI,53728,No
+C2596,Magnolia Condominiums Inc,6085555123,Madison,WI,53738,No
+C2599,Woodland Golf Club,9735555795,Newark,NJ,07150,No
+C2600,Lakeview Apartments Co,5085550814,Worcester,MA,01611,No
+C2744,REDWOOD SENIOR LIVING,6085551149,Madison,WI,53761,No
+C2747,VISTA SHOPPING CENTER,9735559621,Newark,NJ,07127,No
+C2748,LINDEN APARTMENTS,4145551695,Milwaukee,WI,53281,No
+C2750,SYCAMORE MONTESSORI SCHOOL,6085553366,Madison,WI,53793,No
+C2752,SYCAMORE CHURCH,8605551437,Hartford,CT,06138,No
+C2753,GRANITE CONDOMINIUMS,9735551074,Newark,NJ,07148,No
+C2754,PRAIRIE POINT CHURCH,3125553190,Chicago,IL,60631,No
+C2755,BEACON TOWNHOMES,3125557244,Chicago,IL,60635,No
+C2757,CRESTVIEW APARTMENTS,6175551325,Boston,MA,02145,No
